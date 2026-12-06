@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.arthur_drive.arthur_drive_app",
+      "sha256_cert_fingerprints": ["D4:04:8C:0E:4E:79:43:3F:D3:86:05:2E:C2:74:0E:B2:66:A0:02:8D:AF:3F:F1:2E:79:0C:AB:5F:E0:71:04:F6"]
+    }
+  }
+]
