@@ -1,2 +1,5 @@
 # Jekyll skips folders that start with a dot; Android App Links need /.well-known/assetlinks.json.
 include: [.well-known]
+# This site shares its origin (https://arthur-drive.github.io) with the web app, so it publishes no HTML pages at all:
+# without this, GitHub Pages turns README.md into the site's index page.
+exclude: [README.md]
